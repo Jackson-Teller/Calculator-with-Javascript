@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+.cal{
+    width: 400px;
+    background-color: black;
+    color : white;
+}
+.screen {
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: right;
+    padding: 20px 5px;
+}
+.cal-button {
+    background-color: #dfdfdf;
+    color: black;
+    height: 100px;
+    width: 24.5%;
+    border: none;
+    border-radius: 0;
+    font-size: 40px;
+    cursor: pointer;
+    margin: 0 .5% 0 0;
+}
+.cal-button:hover {
+    background-color: #f5f5f5;
+}
+.cal-button:active {
+    background-color: #b0b1b3;
+}
+.double {
+    width: 49.5%;
+}
+.tripple {
+    width: 74.8%;
+}
+.cal-button:last-child {
+    background-color: orange;
+    color: white;
+}
+.cal-button:last-child:hover {
+    background-color: rgba(255, 166, 0, 0.806);
+    color: white;
+}
+.cal-row {
+    display: flex;
+    align-content: stretch;
+    margin: 0 0 .5% 0;
+}
